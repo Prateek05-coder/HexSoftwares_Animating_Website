@@ -246,38 +246,6 @@ We welcome contributions! Here's how you can help:
 
 ---
 
-## 📸 Screenshots
-
-<div align="center">
-
-### Hero Section with Particle Animation
-![Hero Section](./screenshots/hero-section.png)
-
-### Interactive Gallery Modal
-![Gallery Modal](./screenshots/gallery-modal.png)
-
-### 360° Virtual Tour Interface
-![Virtual Tour](./screenshots/virtual-tour.png)
-
-### Booking System Wizard
-![Booking Form](./screenshots/booking-form.png)
-
-</div>
-
----
-
-## 🎉 Live Demo
-
-**🌟 [View Live Demo](https://your-demo-url.com)**
-
-Experience all features in action:
-- Smooth animations and transitions
-- Interactive virtual tours
-- Responsive gallery system
-- Functional booking process
-
----
-
 ## 📜 License
 
 ```
@@ -311,9 +279,9 @@ copies or substantial portions of the Software.
 ## 📞 Contact & Support
 
 - **GitHub Issues**: Report bugs and request features
-- **Email**: developer@eliteadventurehub.com
-- **Portfolio**: [yourportfolio.com](https://prateek05-coder.github.io)
-- **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/g-meher-prateek)
+- **Email**: prateekmeherg05@gmail.com
+- **Portfolio**: [My Portfolio](https://prateek05-coder.github.io)
+- **LinkedIn**: [G Meher Prateek](https://linkedin.com/in/g-meher-prateek)
 
 ---
 
