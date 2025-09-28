@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en" data-color-scheme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Adventure Hub - Experience the Future of Entertainment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+        <div class="cursor-trail"></div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-particles"></div>
+                <h2>Elite Adventure Hub</h2>
+            </div>
+            <div class="loading-progress">
+                <div class="progress-bar"></div>
+                <span class="progress-text">Loading Experience... <span id="progress-percent">0%</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <div class="logo-container">
+                    <div class="logo-glow"></div>
+                    <h2>Elite Adventure Hub</h2>
+                </div>
+            </div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#facilities" class="nav__link">Facilities</a></li>
+                    <li class="nav__item"><a href="#experiences" class="nav__link">Experiences</a></li>
+                    <li class="nav__item"><a href="#events" class="nav__link">Events</a></li>
+                    <li class="nav__item"><a href="#gallery" class="nav__link">Gallery</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav__actions">
+                <button class="btn btn--primary btn--sm magnetic-btn" id="nav-book-btn">Book Now</button>
+                <div class="nav__toggle" id="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero__video-bg">
+                <div class="video-overlay"></div>
+                <div class="hero__particles" id="hero-particles"></div>
+                <div class="floating-orbs">
+                    <div class="orb orb-1"></div>
+                    <div class="orb orb-2"></div>
+                    <div class="orb orb-3"></div>
+                    <div class="orb orb-4"></div>
+                </div>
+            </div>
+            <div class="hero__content container">
+                <div class="hero__text">
+                    <h1 class="hero__title">
+                        <span class="typewriter" id="typewriter">Elite Adventure Hub</span>
+                    </h1>
+                    <p class="hero__subtitle">Experience the Future of Entertainment</p>
+                    <p class="hero__description">
+                        Cutting-edge technology meets premium entertainment in our state-of-the-art facility. 
+                        Immerse yourself in virtual reality, compete in esports tournaments, or enjoy our futuristic mini golf.
+                    </p>
+                    <div class="hero__buttons">
+                        <button class="btn btn--primary btn--lg hero__btn magnetic-btn" id="hero-book-btn" data-text="Book Experience">
+                            Book Experience
+                        </button>
+                        <button class="btn btn--outline btn--lg hero__btn magnetic-btn" id="hero-tour-btn" data-text="Virtual Tour">
+                            Virtual Tour
+                        </button>
+                        <button class="btn btn--secondary btn--lg hero__btn magnetic-btn" id="hero-learn-btn" data-text="Learn More">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="floating-elements">
+                        <div class="floating-shape shape-1"></div>
+                        <div class="floating-shape shape-2"></div>
+                        <div class="floating-shape shape-3"></div>
+                        <div class="floating-shape shape-4"></div>
+                        <div class="floating-shape shape-5"></div>
+                        <div class="floating-shape shape-6"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span>Scroll to Explore</span>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card magnetic-btn" data-stat="50000">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                    <div class="stat-card magnetic-btn" data-stat="25">
+                        <div class="stat-icon">🎮</div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Gaming Stations</div>
+                    </div>
+                    <div class="stat-card magnetic-btn" data-stat="18">
+                        <div class="stat-icon">🏌️</div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Golf Holes</div>
+                    </div>
+                    <div class="stat-card magnetic-btn" data-stat="99">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Satisfaction Rate%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities Section -->
+        <section id="facilities" class="facilities">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Premium Facilities</h2>
+                    <p class="section-subtitle">State-of-the-art technology meets ultimate entertainment</p>
+                </div>
+                
+                <div class="facilities-grid">
+                    <div class="facility-card magnetic-btn" data-facility="vr">
+                        <div class="facility-card__inner">
+                            <div class="facility-card__front">
+                                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Cdefs%3E%3ClinearGradient id='vr1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300f2fe'/%3E%3Cstop offset='100%25' stop-color='%234facfe'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23vr1)'/%3E%3Ccircle cx='300' cy='200' r='80' fill='rgba(255,255,255,0.2)'/%3E%3Ctext x='300' y='210' text-anchor='middle' dy='0.3em' fill='white' font-family='Arial' font-size='24' font-weight='bold'%3EVR Arena%3C/text%3E%3C/svg%3E" alt="VR Gaming Arena" class="facility-image">
+                                <div class="facility-overlay">
+                                    <div class="facility-icon">🥽</div>
+                                    <h3 class="facility-title">VR Gaming Arena</h3>
+                                </div>
+                            </div>
+                            <div class="facility-card__back">
+                                <div class="facility-details">
+                                    <h3>VR Gaming Arena</h3>
+                                    <p>Immersive virtual reality experiences with latest VR technology</p>
+                                    <ul class="facility-features">
+                                        <li>8K Resolution Headsets</li>
+                                        <li>Haptic Feedback Suits</li>
+                                        <li>Room Scale Tracking</li>
+                                        <li>Climate Control</li>
+                                        <li>Multi-Player Support</li>
+                                    </ul>
+                                    <div class="facility-pricing">$45/hour</div>
+                                    <button class="btn btn--primary btn--sm facility-book-btn magnetic-btn">Explore Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="facility-card magnetic-btn" data-facility="golf">
+                        <div class="facility-card__inner">
+                            <div class="facility-card__front">
+                                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Cdefs%3E%3ClinearGradient id='golf1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2367b26f'/%3E%3Cstop offset='100%25' stop-color='%234ca2cd'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23golf1)'/%3E%3Cpath d='M150 300 Q300 200 450 300' stroke='rgba(255,255,255,0.5)' stroke-width='4' fill='none'/%3E%3Ccircle cx='450' cy='300' r='15' fill='white'/%3E%3Ctext x='300' y='210' text-anchor='middle' dy='0.3em' fill='white' font-family='Arial' font-size='24' font-weight='bold'%3EFuturi Golf%3C/text%3E%3C/svg%3E" alt="Futuristic Mini Golf" class="facility-image">
+                                <div class="facility-overlay">
+                                    <div class="facility-icon">🏌️</div>
+                                    <h3 class="facility-title">Futuristic Mini Golf</h3>
+                                </div>
+                            </div>
+                            <div class="facility-card__back">
+                                <div class="facility-details">
+                                    <h3>Futuristic Mini Golf</h3>
+                                    <p>18-hole futuristic themed mini golf with interactive obstacles</p>
+                                    <ul class="facility-features">
+                                        <li>18 Unique Holes</li>
+                                        <li>LED Light Shows</li>
+                                        <li>Interactive Obstacles</li>
+                                        <li>Digital Scoring</li>
+                                        <li>Themed Environments</li>
+                                    </ul>
+                                    <div class="facility-pricing">$25/round</div>
+                                    <button class="btn btn--primary btn--sm facility-book-btn magnetic-btn">Explore Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="facility-card magnetic-btn" data-facility="drone">
+                        <div class="facility-card__inner">
+                            <div class="facility-card__front">
+                                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Cdefs%3E%3ClinearGradient id='drone1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff7e5f'/%3E%3Cstop offset='100%25' stop-color='%23feb47b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23drone1)'/%3E%3Cpolygon points='280,160 320,160 340,200 260,200' fill='rgba(255,255,255,0.3)'/%3E%3Ccircle cx='290' cy='170' r='8' fill='white'/%3E%3Ccircle cx='310' cy='170' r='8' fill='white'/%3E%3Ctext x='300' y='250' text-anchor='middle' dy='0.3em' fill='white' font-family='Arial' font-size='24' font-weight='bold'%3EDrone Racing%3C/text%3E%3C/svg%3E" alt="Drone Racing Track" class="facility-image">
+                                <div class="facility-overlay">
+                                    <div class="facility-icon">🚁</div>
+                                    <h3 class="facility-title">Drone Racing Track</h3>
+                                </div>
+                            </div>
+                            <div class="facility-card__back">
+                                <div class="facility-details">
+                                    <h3>Drone Racing Track</h3>
+                                    <p>Professional indoor drone racing circuit with FPV experience</p>
+                                    <ul class="facility-features">
+                                        <li>Multiple Track Layouts</li>
+                                        <li>FPV Racing Systems</li>
+                                        <li>High-Speed Drones</li>
+                                        <li>Professional Timing</li>
+                                        <li>Beginner Training</li>
+                                    </ul>
+                                    <div class="facility-pricing">$40/session</div>
+                                    <button class="btn btn--primary btn--sm facility-book-btn magnetic-btn">Explore Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="facility-card magnetic-btn" data-facility="esports">
+                        <div class="facility-card__inner">
+                            <div class="facility-card__front">
+                                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Cdefs%3E%3ClinearGradient id='esports1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236a11cb'/%3E%3Cstop offset='100%25' stop-color='%232575fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23esports1)'/%3E%3Crect x='220' y='160' width='160' height='100' rx='10' fill='rgba(255,255,255,0.2)'/%3E%3Crect x='235' y='175' width='130' height='70' rx='5' fill='rgba(255,255,255,0.1)'/%3E%3Ctext x='300' y='290' text-anchor='middle' dy='0.3em' fill='white' font-family='Arial' font-size='24' font-weight='bold'%3EEsports Hub%3C/text%3E%3C/svg%3E" alt="Esports Lounge" class="facility-image">
+                                <div class="facility-overlay">
+                                    <div class="facility-icon">🎮</div>
+                                    <h3 class="facility-title">Esports Lounge</h3>
+                                </div>
+                            </div>
+                            <div class="facility-card__back">
+                                <div class="facility-details">
+                                    <h3>Esports Lounge</h3>
+                                    <p>Professional gaming setup with latest hardware and streaming capability</p>
+                                    <ul class="facility-features">
+                                        <li>RTX 4090 Gaming Rigs</li>
+                                        <li>4K 144Hz Monitors</li>
+                                        <li>Professional Peripherals</li>
+                                        <li>Streaming Setup</li>
+                                        <li>Tournament Platform</li>
+                                    </ul>
+                                    <div class="facility-pricing">$30/hour</div>
+                                    <button class="btn btn--primary btn--sm facility-book-btn magnetic-btn">Explore Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="facility-card magnetic-btn" data-facility="cafe">
+                        <div class="facility-card__inner">
+                            <div class="facility-card__front">
+                                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Cdefs%3E%3ClinearGradient id='cafe1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff6b6b'/%3E%3Cstop offset='100%25' stop-color='%23ffa726'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23cafe1)'/%3E%3Cellipse cx='300' cy='220' rx='60' ry='40' fill='rgba(255,255,255,0.3)'/%3E%3Crect x='270' y='200' width='60' height='15' rx='7' fill='rgba(255,255,255,0.5)'/%3E%3Ctext x='300' y='290' text-anchor='middle' dy='0.3em' fill='white' font-family='Arial' font-size='24' font-weight='bold'%3EPremium Café%3C/text%3E%3C/svg%3E" alt="Premium Café" class="facility-image">
+                                <div class="facility-overlay">
+                                    <div class="facility-icon">☕</div>
+                                    <h3 class="facility-title">Premium Café</h3>
+                                </div>
+                            </div>
+                            <div class="facility-card__back">
+                                <div class="facility-details">
+                                    <h3>Premium Café</h3>
+                                    <p>Tech-enhanced café with digital menus and robotic service</p>
+                                    <ul class="facility-features">
+                                        <li>Digital AR Menus</li>
+                                        <li>Robotic Service</li>
+                                        <li>Artisanal Coffee</li>
+                                        <li>Gourmet Snacks</li>
+                                        <li>High-Speed WiFi</li>
+                                    </ul>
+                                    <div class="facility-pricing">$8-25/item</div>
+                                    <button class="btn btn--primary btn--sm facility-book-btn magnetic-btn">Explore Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="facility-card magnetic-btn" data-facility="events">
+                        <div class="facility-card__inner">
+                            <div class="facility-card__front">
+                                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Cdefs%3E%3ClinearGradient id='event1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2384fab0'/%3E%3Cstop offset='100%25' stop-color='%238fd3f4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23event1)'/%3E%3Cpolygon points='300,150 350,200 300,250 250,200' fill='rgba(255,255,255,0.4)'/%3E%3Ccircle cx='280' cy='180' r='10' fill='rgba(255,255,255,0.6)'/%3E%3Ccircle cx='320' cy='220' r='8' fill='rgba(255,255,255,0.6)'/%3E%3Ctext x='300' y='290' text-anchor='middle' dy='0.3em' fill='white' font-family='Arial' font-size='24' font-weight='bold'%3EEvent Spaces%3C/text%3E%3C/svg%3E" alt="Event Spaces" class="facility-image">
+                                <div class="facility-overlay">
+                                    <div class="facility-icon">🎉</div>
+                                    <h3 class="facility-title">Event Spaces</h3>
+                                </div>
+                            </div>
+                            <div class="facility-card__back">
+                                <div class="facility-details">
+                                    <h3>Event Spaces</h3>
+                                    <p>Flexible event spaces with holographic displays and smart lighting</p>
+                                    <ul class="facility-features">
+                                        <li>Holographic Displays</li>
+                                        <li>Smart Lighting</li>
+                                        <li>Flexible Layouts</li>
+                                        <li>AV Equipment</li>
+                                        <li>Catering Service</li>
+                                    </ul>
+                                    <div class="facility-pricing">$200-1000/event</div>
+                                    <button class="btn btn--primary btn--sm facility-book-btn magnetic-btn">Explore Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiences Section -->
+        <section id="experiences" class="experiences">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Premium Experiences</h2>
+                    <p class="section-subtitle">Curated adventures for ultimate entertainment</p>
+                </div>
+                
+                <div class="experiences-timeline">
+                    <div class="experience-item magnetic-btn" data-experience="0">
+                        <div class="experience-content">
+                            <div class="experience-time">60 min</div>
+                            <h3>Ultimate VR Adventure</h3>
+                            <p>Complete VR experience with multiple worlds to explore</p>
+                            <div class="experience-price">$45</div>
+                            <button class="btn btn--outline btn--sm magnetic-btn experience-select-btn">Select Experience</button>
+                        </div>
+                    </div>
+                    <div class="experience-item magnetic-btn" data-experience="1">
+                        <div class="experience-content">
+                            <div class="experience-time">90 min</div>
+                            <h3>Golf & Game Combo</h3>
+                            <p>Mini golf followed by arcade gaming session</p>
+                            <div class="experience-price">$35</div>
+                            <button class="btn btn--outline btn--sm magnetic-btn experience-select-btn">Select Experience</button>
+                        </div>
+                    </div>
+                    <div class="experience-item magnetic-btn" data-experience="2">
+                        <div class="experience-content">
+                            <div class="experience-time">45 min</div>
+                            <h3>Drone Racing Championship</h3>
+                            <p>Competitive drone racing with real-time leaderboards</p>
+                            <div class="experience-price">$40</div>
+                            <button class="btn btn--outline btn--sm magnetic-btn experience-select-btn">Select Experience</button>
+                        </div>
+                    </div>
+                    <div class="experience-item magnetic-btn" data-experience="3">
+                        <div class="experience-content">
+                            <div class="experience-time">120 min</div>
+                            <h3>Esports Tournament</h3>
+                            <p>Organized tournaments across popular games</p>
+                            <div class="experience-price">$25</div>
+                            <button class="btn btn--outline btn--sm magnetic-btn experience-select-btn">Select Experience</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="events">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Upcoming Events</h2>
+                    <p class="section-subtitle">Compete in tournaments and win amazing prizes</p>
+                </div>
+                
+                <div class="events-grid">
+                    <div class="event-card magnetic-btn" data-event="vr-championship">
+                        <div class="event-date">
+                            <span class="month">Oct</span>
+                            <span class="day">15</span>
+                        </div>
+                        <div class="event-content">
+                            <h3>VR Championship Series</h3>
+                            <p class="event-type">Tournament</p>
+                            <div class="event-prize">Prize: $5,000</div>
+                            <div class="event-participants">32 participants</div>
+                            <button class="btn btn--primary btn--sm magnetic-btn event-register-btn">Register Now</button>
+                        </div>
+                        <div class="event-glow"></div>
+                    </div>
+                    
+                    <div class="event-card magnetic-btn" data-event="drone-racing">
+                        <div class="event-date">
+                            <span class="month">Oct</span>
+                            <span class="day">22</span>
+                        </div>
+                        <div class="event-content">
+                            <h3>Drone Racing League</h3>
+                            <p class="event-type">Competition</p>
+                            <div class="event-prize">Prize: $3,000</div>
+                            <div class="event-participants">16 participants</div>
+                            <button class="btn btn--primary btn--sm magnetic-btn event-register-btn">Register Now</button>
+                        </div>
+                        <div class="event-glow"></div>
+                    </div>
+                    
+                    <div class="event-card magnetic-btn" data-event="golf-masters">
+                        <div class="event-date">
+                            <span class="month">Oct</span>
+                            <span class="day">29</span>
+                        </div>
+                        <div class="event-content">
+                            <h3>Mini Golf Masters</h3>
+                            <p class="event-type">Tournament</p>
+                            <div class="event-prize">Prize: $2,000</div>
+                            <div class="event-participants">64 participants</div>
+                            <button class="btn btn--primary btn--sm magnetic-btn event-register-btn">Register Now</button>
+                        </div>
+                        <div class="event-glow"></div>
+                    </div>
+                    
+                    <div class="event-card magnetic-btn" data-event="esports-championship">
+                        <div class="event-date">
+                            <span class="month">Nov</span>
+                            <span class="day">05</span>
+                        </div>
+                        <div class="event-content">
+                            <h3>Esports Championship</h3>
+                            <p class="event-type">Tournament</p>
+                            <div class="event-prize">Prize: $8,000</div>
+                            <div class="event-participants">128 participants</div>
+                            <button class="btn btn--primary btn--sm magnetic-btn event-register-btn">Register Now</button>
+                        </div>
+                        <div class="event-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Experience Gallery</h2>
+                    <p class="section-subtitle">Immerse yourself in our world-class facilities</p>
+                </div>
+                
+                <div class="gallery-filters">
+                    <button class="filter-btn active magnetic-btn" data-filter="all">All</button>
+                    <button class="filter-btn magnetic-btn" data-filter="vr">VR</button>
+                    <button class="filter-btn magnetic-btn" data-filter="golf">Golf</button>
+                    <button class="filter-btn magnetic-btn" data-filter="drone">Drone</button>
+                    <button class="filter-btn magnetic-btn" data-filter="esports">Esports</button>
+                    <button class="filter-btn magnetic-btn" data-filter="events">Events</button>
+                    <button class="filter-btn magnetic-btn" data-filter="cafe">Café</button>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item magnetic-btn" data-category="vr">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Cdefs%3E%3ClinearGradient id='gal1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23667eea'/%3E%3Cstop offset='100%25' stop-color='%23764ba2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23gal1)'/%3E%3Ccircle cx='200' cy='150' r='50' fill='rgba(255,255,255,0.3)'/%3E%3Ctext x='200' y='160' text-anchor='middle' fill='white' font-size='14'%3EVR Setup%3C/text%3E%3C/svg%3E" alt="VR Gaming Setup">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item magnetic-btn" data-category="golf">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Cdefs%3E%3ClinearGradient id='gal2' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2367b26f'/%3E%3Cstop offset='100%25' stop-color='%234ca2cd'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23gal2)'/%3E%3Cpath d='M100 200 Q200 100 300 200' stroke='white' stroke-width='3' fill='none'/%3E%3Ctext x='200' y='250' text-anchor='middle' fill='white' font-size='14'%3EMini Golf%3C/text%3E%3C/svg%3E" alt="Mini Golf Course">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item magnetic-btn" data-category="drone">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Cdefs%3E%3ClinearGradient id='gal3' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff7e5f'/%3E%3Cstop offset='100%25' stop-color='%23feb47b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23gal3)'/%3E%3Cpolygon points='180,120 220,120 240,160 160,160' fill='rgba(255,255,255,0.4)'/%3E%3Ctext x='200' y='200' text-anchor='middle' fill='white' font-size='14'%3EDrone Track%3C/text%3E%3C/svg%3E" alt="Drone Racing Track">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item magnetic-btn" data-category="esports">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Cdefs%3E%3ClinearGradient id='gal4' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236a11cb'/%3E%3Cstop offset='100%25' stop-color='%232575fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23gal4)'/%3E%3Crect x='150' y='120' width='100' height='60' rx='5' fill='rgba(255,255,255,0.3)'/%3E%3Ctext x='200' y='220' text-anchor='middle' fill='white' font-size='14'%3EGaming Setup%3C/text%3E%3C/svg%3E" alt="Gaming Stations">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item magnetic-btn" data-category="events">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Cdefs%3E%3ClinearGradient id='gal5' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2384fab0'/%3E%3Cstop offset='100%25' stop-color='%238fd3f4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23gal5)'/%3E%3Cpolygon points='200,100 250,150 200,200 150,150' fill='rgba(255,255,255,0.5)'/%3E%3Ctext x='200' y='240' text-anchor='middle' fill='white' font-size='14'%3EEvent Space%3C/text%3E%3C/svg%3E" alt="Event Space">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item magnetic-btn" data-category="cafe">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Cdefs%3E%3ClinearGradient id='gal6' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff6b6b'/%3E%3Cstop offset='100%25' stop-color='%23ffa726'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23gal6)'/%3E%3Cellipse cx='200' cy='150' rx='40' ry='30' fill='rgba(255,255,255,0.4)'/%3E%3Ctext x='200' y='220' text-anchor='middle' fill='white' font-size='14'%3ECafé Area%3C/text%3E%3C/svg%3E" alt="Premium Café">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn magnetic-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What Our Guests Say</h2>
+                    <p class="section-subtitle">Hear from our satisfied customers</p>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <p>"The VR experience is absolutely mind-blowing! The graphics are incredible and the haptic feedback makes it feel so real. I spent 3 hours here and didn't want to leave!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Ccircle cx='40' cy='40' r='40' fill='%234facfe'/%3E%3Ccircle cx='40' cy='35' r='15' fill='white'/%3E%3Cpath d='M20 65 Q40 50 60 65 Z' fill='white'/%3E%3C/svg%3E" alt="Alex Johnson">
+                                </div>
+                                <div>
+                                    <h4>Alex Johnson</h4>
+                                    <span>VR Enthusiast</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <p>"Hosted our company event here and it was phenomenal. The staff was amazing, the technology is cutting-edge, and our team had an unforgettable experience."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Ccircle cx='40' cy='40' r='40' fill='%23ff6b6b'/%3E%3Ccircle cx='40' cy='35' r='15' fill='white'/%3E%3Cpath d='M20 65 Q40 50 60 65 Z' fill='white'/%3E%3C/svg%3E" alt="Sarah Chen">
+                                </div>
+                                <div>
+                                    <h4>Sarah Chen</h4>
+                                    <span>Event Organizer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <p>"Best drone racing facility I've ever been to. The tracks are challenging, the equipment is professional-grade, and the FPV experience is absolutely unmatched."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Ccircle cx='40' cy='40' r='40' fill='%2367b26f'/%3E%3Ccircle cx='40' cy='35' r='15' fill='white'/%3E%3Cpath d='M20 65 Q40 50 60 65 Z' fill='white'/%3E%3C/svg%3E" alt="Mike Rodriguez">
+                                </div>
+                                <div>
+                                    <h4>Mike Rodriguez</h4>
+                                    <span>Drone Pilot</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <p>"The Esports lounge is incredible! Professional-grade equipment, high-speed internet, and streaming capabilities. Perfect for content creation and competitive gaming."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Ccircle cx='40' cy='40' r='40' fill='%236a11cb'/%3E%3Ccircle cx='40' cy='35' r='15' fill='white'/%3E%3Cpath d='M20 65 Q40 50 60 65 Z' fill='white'/%3E%3C/svg%3E" alt="Emma Wilson">
+                                </div>
+                                <div>
+                                    <h4>Emma Wilson</h4>
+                                    <span>Gaming Streamer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="testimonial-prev magnetic-btn">‹</button>
+                    <button class="testimonial-next magnetic-btn">›</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Ready for your next adventure?</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Adventure Blvd<br>Future City, FC 12345</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@eliteadventurehub.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>Mon-Sun: 10AM - 11PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Name</label>
+                                <input type="text" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email</label>
+                                <input type="email" name="email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Subject</label>
+                            <input type="text" name="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea name="message" class="form-control" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width magnetic-btn">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading hidden">Sending...</span>
+                        </button>
+                        <div class="form-success hidden">
+                            <p>✅ Message sent successfully! We'll get back to you soon.</p>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="newsletter-signup">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for latest updates and exclusive offers!</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Enter your email" class="form-control" required>
+                        <button type="submit" class="btn btn--primary magnetic-btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Elite Adventure Hub</h3>
+                    <p>Experience the future of entertainment with cutting-edge technology and premium facilities.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link magnetic-btn" target="_blank">📘</a>
+                        <a href="#" class="social-link magnetic-btn" target="_blank">📷</a>
+                        <a href="#" class="social-link magnetic-btn" target="_blank">🐦</a>
+                        <a href="#" class="social-link magnetic-btn" target="_blank">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#experiences">Experiences</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Facilities</h4>
+                    <ul>
+                        <li><a href="#facilities">VR Gaming Arena</a></li>
+                        <li><a href="#facilities">Futuristic Mini Golf</a></li>
+                        <li><a href="#facilities">Drone Racing</a></li>
+                        <li><a href="#facilities">Esports Lounge</a></li>
+                        <li><a href="#facilities">Premium Café</a></li>
+                        <li><a href="#facilities">Event Spaces</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📍 123 Adventure Blvd</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>✉️ info@eliteadventurehub.com</li>
+                        <li>🕒 Mon-Sun: 10AM-11PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Elite Adventure Hub. All rights reserved.</p>
+                <button class="back-to-top magnetic-btn" id="back-to-top">
+                    <span>↑</span>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal hidden" id="booking-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close magnetic-btn">&times;</button>
+            <div class="booking-wizard">
+                <div class="wizard-header">
+                    <h3>Book Your Adventure</h3>
+                    <div class="wizard-progress">
+                        <div class="progress-step active">1</div>
+                        <div class="progress-step">2</div>
+                        <div class="progress-step">3</div>
+                        <div class="progress-step">4</div>
+                    </div>
+                </div>
+                <div class="wizard-content">
+                    <div class="wizard-step active" data-step="1">
+                        <h4>Select Facility</h4>
+                        <div class="facility-options">
+                            <div class="option-card" data-facility="vr">
+                                <div class="option-icon">🥽</div>
+                                <h5>VR Gaming Arena</h5>
+                                <p>$45/hour - Ultimate immersion</p>
+                            </div>
+                            <div class="option-card" data-facility="golf">
+                                <div class="option-icon">🏌️</div>
+                                <h5>Futuristic Mini Golf</h5>
+                                <p>$25/round - Interactive fun</p>
+                            </div>
+                            <div class="option-card" data-facility="drone">
+                                <div class="option-icon">🚁</div>
+                                <h5>Drone Racing</h5>
+                                <p>$40/session - High-speed thrills</p>
+                            </div>
+                            <div class="option-card" data-facility="esports">
+                                <div class="option-icon">🎮</div>
+                                <h5>Esports Lounge</h5>
+                                <p>$30/hour - Pro gaming</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wizard-step" data-step="2">
+                        <h4>Choose Experience Package</h4>
+                        <div class="package-options">
+                            <div class="package-card" data-package="basic">
+                                <h5>Basic Package</h5>
+                                <div class="package-price">Starting at $25</div>
+                                <ul>
+                                    <li>30-60 minutes</li>
+                                    <li>Standard equipment</li>
+                                    <li>Basic instruction</li>
+                                </ul>
+                            </div>
+                            <div class="package-card popular" data-package="premium">
+                                <div class="popular-badge">Most Popular</div>
+                                <h5>Premium Package</h5>
+                                <div class="package-price">Starting at $45</div>
+                                <ul>
+                                    <li>60-90 minutes</li>
+                                    <li>Premium equipment</li>
+                                    <li>Personal guide</li>
+                                    <li>Photo package included</li>
+                                </ul>
+                            </div>
+                            <div class="package-card" data-package="ultimate">
+                                <h5>Ultimate Package</h5>
+                                <div class="package-price">Starting at $75</div>
+                                <ul>
+                                    <li>120+ minutes</li>
+                                    <li>Exclusive access</li>
+                                    <li>Private session</li>
+                                    <li>Video recording</li>
+                                    <li>Refreshments included</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wizard-step" data-step="3">
+                        <h4>Select Date & Time</h4>
+                        <div class="datetime-picker">
+                            <div class="date-section">
+                                <label>Choose Date</label>
+                                <input type="date" class="form-control" id="booking-date">
+                                <div class="availability-info">
+                                    <span class="available">Available</span>
+                                    <span class="limited">Limited</span>
+                                    <span class="busy">Busy</span>
+                                </div>
+                            </div>
+                            <div class="time-section">
+                                <label>Choose Time</label>
+                                <div class="time-slots">
+                                    <button class="time-slot" data-time="10:00">10:00 AM</button>
+                                    <button class="time-slot" data-time="12:00">12:00 PM</button>
+                                    <button class="time-slot" data-time="14:00">2:00 PM</button>
+                                    <button class="time-slot" data-time="16:00">4:00 PM</button>
+                                    <button class="time-slot" data-time="18:00">6:00 PM</button>
+                                    <button class="time-slot" data-time="20:00">8:00 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wizard-step" data-step="4">
+                        <h4>Personal Details & Confirmation</h4>
+                        <div class="personal-details">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" name="fullName" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" name="phone" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email</label>
+                                <input type="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Special Requests (Optional)</label>
+                                <textarea name="requests" class="form-control" rows="3"></textarea>
+                            </div>
+                        </div>
+                        <div class="booking-summary">
+                            <h5>Booking Summary</h5>
+                            <div class="summary-item">
+                                <span>Facility:</span>
+                                <span id="summary-facility">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Package:</span>
+                                <span id="summary-package">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Date & Time:</span>
+                                <span id="summary-datetime">-</span>
+                            </div>
+                            <div class="summary-item total">
+                                <span>Total Price:</span>
+                                <span id="summary-total">$0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="wizard-actions">
+                    <button class="btn btn--outline magnetic-btn" id="wizard-prev" style="display: none;">Previous</button>
+                    <button class="btn btn--primary magnetic-btn" id="wizard-next">Next Step</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Facility Detail Modal -->
+    <div class="modal hidden" id="facility-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close magnetic-btn">&times;</button>
+            <div class="facility-detail">
+                <div class="facility-hero">
+                    <img id="facility-hero-image" src="" alt="">
+                    <div class="facility-hero-overlay">
+                        <h2 id="facility-hero-title"></h2>
+                        <p id="facility-hero-description"></p>
+                    </div>
+                </div>
+                <div class="facility-content">
+                    <div class="facility-info">
+                        <h3>Features & Amenities</h3>
+                        <ul id="facility-features-list"></ul>
+                    </div>
+                    <div class="facility-pricing-info">
+                        <h3>Pricing</h3>
+                        <div class="pricing-table">
+                            <div class="pricing-option">
+                                <span>Single Session</span>
+                                <span id="facility-single-price">$0</span>
+                            </div>
+                            <div class="pricing-option">
+                                <span>Group Package</span>
+                                <span id="facility-group-price">$0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="facility-actions">
+                    <button class="btn btn--primary btn--lg magnetic-btn facility-modal-book">Book This Facility</button>
+                    <button class="btn btn--outline btn--lg magnetic-btn" id="facility-tour-btn">Take Virtual Tour</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="modal hidden" id="gallery-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content gallery-lightbox">
+            <button class="modal-close magnetic-btn">&times;</button>
+            <div class="lightbox-content">
+                <img id="lightbox-image" src="" alt="">
+                <div class="lightbox-nav">
+                    <button class="lightbox-prev magnetic-btn">‹</button>
+                    <button class="lightbox-next magnetic-btn">›</button>
+                </div>
+                <div class="lightbox-info">
+                    <h3 id="lightbox-title"></h3>
+                    <p id="lightbox-description"></p>
+                </div>
+            </div>
+        </div>
+        <video id="gallery-modal-video" controls style="display:none;width:90%;height:auto;">
+    <source id="videoSrc" src="" type="video/mp4">
+    Your browser does not support the video tag.
+    </video>
+    <img id="gallery-modal-image" src="" alt="" style="display:none;width:90%;height:auto;"/>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
